@@ -6,7 +6,7 @@ public class TakeInputFromUserInArray {
         int size = sc.nextInt();
         int Marks [] = new int[size];
         for( int i = 0 ; i < size; i++ ){
-            System.out.print("Enter the elements of an array");
+            System.out.print("Enter the elements of an array:");
         Marks[i]= sc.nextInt();
         }
         
