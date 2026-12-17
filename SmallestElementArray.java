@@ -16,7 +16,7 @@ public class SmallestElementArray {
                 min = marks[i];
             }
         }
-        System.out.println("The Smallest element of an Array is : "+min);
+        System.out.print("The Smallest element of an Array is : "+min);
     }
     
 }
