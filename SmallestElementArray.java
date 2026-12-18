@@ -2,11 +2,11 @@ import java.util.*;
 public class SmallestElementArray {
     public static void main (String args []){
         Scanner sc = new Scanner(System.in);
-        System.err.println("Enter the size of an array");
+        System.err.print("Enter the size of an array");
         int size = sc.nextInt();
         int marks[]=  new int[size];
         for(int i=0; i<size; i++){
-            System.out.println("enter the elements in array");
+            System.out.print("enter the elements in array");
             marks[i]= sc.nextInt();
 
         }
